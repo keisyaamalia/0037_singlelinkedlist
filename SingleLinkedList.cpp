@@ -8,3 +8,7 @@ class node
     int noMhs;
     node *next;
 };
+class LinkedList
+{
+    
+};
